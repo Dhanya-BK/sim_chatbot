@@ -1,0 +1,12 @@
+Course: Artificial Intelligence
+
+Topics:
+- Introduction to AI
+- Machine Learning
+- Neural Networks
+- NLP
+- Computer Vision
+
+College Info:
+- Working hours: 9 AM to 5 PM
+- Library: 8 AM to 8 PM
